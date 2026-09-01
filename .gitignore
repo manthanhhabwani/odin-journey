@@ -1,0 +1,4 @@
+# Ignore content creation drafts & scripts
+content-pipeline/
+content-pipeline/**
+/home/manthan/odin-development/odin-journey/content-pipeline

@@ -1,4 +1,4 @@
-# Day 01 — 26 August 2026
+# Day 01 — 01 September 2026
 
 ### 📌 Milestone & Focus
 - **Course Section:** Full-Stack Environment Setup & Tooling Configuration
